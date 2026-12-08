@@ -1,0 +1,6 @@
+{
+  "name": "ترجمان وتعلّم - Tarjuman Language Tutor",
+  "description": "مترجم ذكي وتطبيق لتعليم اللغات بمحادثة الذكاء الاصطناعي مع شرح القواعد والنطق والتمارين التفاعلية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
